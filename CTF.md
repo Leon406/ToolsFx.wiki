@@ -40,7 +40,7 @@ CTF
 
 一战使用栏块密码.
 
-**特征**: 只有ADFGV**X**
+**特征**: 只有ADFG**V**X
 
 **测试数据**:
 
@@ -49,7 +49,7 @@ CTF
 密钥 CARGO
 
 ```
-FAXDF ADDDG DGFFF AFAXX AFAFX
+FAGDXADDDFDFFFVAXAFAFADG
 ```
 
 
@@ -59,6 +59,13 @@ FAXDF ADDDG DGFFF AFAXX AFAFX
 **特征**: 
 
 **测试数据**:
+字典 btalpdhozkqfvsngjcuxmrewy
+
+密钥 CARGO
+
+```
+FAXDF ADDDG DGFFF AFAXX AFAFX
+```
 
 ## affine
 

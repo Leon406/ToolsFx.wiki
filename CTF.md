@@ -36,8 +36,6 @@ CTF
 ﾟωﾟﾉ= /｀ｍ´）ﾉ ~┻━┻   //*´∇｀*/ ['_']; o=(ﾟｰﾟ)  =_=3; c=(ﾟΘﾟ) =(ﾟｰﾟ)-(ﾟｰﾟ); (ﾟДﾟ) =(ﾟΘﾟ)= (o^_^o)/ (o^_^o);(ﾟДﾟ)={ﾟΘﾟ: '_' ,ﾟωﾟﾉ : ((ﾟωﾟﾉ==3) +'_') [ﾟΘﾟ] ,ﾟｰﾟﾉ :(ﾟωﾟﾉ+ '_')[o^_^o -(ﾟΘﾟ)] ,ﾟДﾟﾉ:((ﾟｰﾟ==3) +'_')[ﾟｰﾟ] }; (ﾟДﾟ) [ﾟΘﾟ] =((ﾟωﾟﾉ==3) +'_') [c^_^o];(ﾟДﾟ) ['c'] = ((ﾟДﾟ)+'_') [ (ﾟｰﾟ)+(ﾟｰﾟ)-(ﾟΘﾟ) ];(ﾟДﾟ) ['o'] = ((ﾟДﾟ)+'_') [ﾟΘﾟ];(ﾟoﾟ)=(ﾟДﾟ) ['c']+(ﾟДﾟ) ['o']+(ﾟωﾟﾉ +'_')[ﾟΘﾟ]+ ((ﾟωﾟﾉ==3) +'_') [ﾟｰﾟ] + ((ﾟДﾟ) +'_') [(ﾟｰﾟ)+(ﾟｰﾟ)]+ ((ﾟｰﾟ==3) +'_') [ﾟΘﾟ]+((ﾟｰﾟ==3) +'_') [(ﾟｰﾟ) - (ﾟΘﾟ)]+(ﾟДﾟ) ['c']+((ﾟДﾟ)+'_') [(ﾟｰﾟ)+(ﾟｰﾟ)]+ (ﾟДﾟ) ['o']+((ﾟｰﾟ==3) +'_') [ﾟΘﾟ];(ﾟДﾟ) ['_'] =(o^_^o) [ﾟoﾟ] [ﾟoﾟ];(ﾟεﾟ)=((ﾟｰﾟ==3) +'_') [ﾟΘﾟ]+ (ﾟДﾟ) .ﾟДﾟﾉ+((ﾟДﾟ)+'_') [(ﾟｰﾟ) + (ﾟｰﾟ)]+((ﾟｰﾟ==3) +'_') [o^_^o -ﾟΘﾟ]+((ﾟｰﾟ==3) +'_') [ﾟΘﾟ]+ (ﾟωﾟﾉ +'_') [ﾟΘﾟ]; (ﾟｰﾟ)+=(ﾟΘﾟ); (ﾟДﾟ)[ﾟεﾟ]='\\'; (ﾟДﾟ).ﾟΘﾟﾉ=(ﾟДﾟ+ ﾟｰﾟ)[o^_^o -(ﾟΘﾟ)];(oﾟｰﾟo)=(ﾟωﾟﾉ +'_')[c^_^o];(ﾟДﾟ) [ﾟoﾟ]='\"';(ﾟДﾟ) ['_'] ( (ﾟДﾟ) ['_'] (ﾟεﾟ+(ﾟДﾟ)[ﾟoﾟ]+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ (ﾟｰﾟ)+ (ﾟΘﾟ)+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ (ﾟｰﾟ)+ (ﾟΘﾟ)+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ (ﾟｰﾟ)+ ((ﾟｰﾟ) + (ﾟΘﾟ))+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ ((ﾟｰﾟ) + (ﾟΘﾟ))+ ((o^_^o) +(o^_^o))+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ (ﾟｰﾟ)+ (o^_^o)+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ ((ﾟｰﾟ) + (ﾟΘﾟ))+ ((ﾟｰﾟ) + (o^_^o))+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ (ﾟｰﾟ)+ (ﾟｰﾟ)+ (ﾟДﾟ)[ﾟεﾟ]+(ﾟΘﾟ)+ (ﾟｰﾟ)+ ((ﾟｰﾟ) + (ﾟΘﾟ))+ (ﾟДﾟ)[ﾟoﾟ]) (ﾟΘﾟ)) ('_');
 ```
 
-
-
 ## [ADFGVX](https://zh.wikipedia.org/zh-cn/ADFGVX%E5%AF%86%E7%A2%BC)
 
 一战使用栏块密码.  ADFGX 的增补版
@@ -53,8 +51,6 @@ CTF
 ```
 FAGDXADDDFDFFFVAXAFAFADG
 ```
-
-
 
 ## ADFGX
 
@@ -86,8 +82,6 @@ y = 5x+8
 IHHWVC SWFRCP
 ```
 
-
-
 ## asciiSum
 
 ascii累计求和
@@ -100,8 +94,6 @@ ascii累计求和
 0 97 212 311 416 524 632 664 779 896 1005 1037 1153 1254 1369 1485
 ```
 
-
-
 ## [atbash](https://zh.wikipedia.org/wiki/%E9%98%BF%E7%89%B9%E5%B7%B4%E5%B8%8C%E5%AF%86%E7%A2%BC)
 
 埃特巴什码,最后一个字母代表第一个字母，倒数第二个字母代表第二个字母
@@ -113,8 +105,6 @@ ascii累计求和
 ```
 SVOOL
 ```
-
-
 
 ## [autoKey](https://zh.wikipedia.org/wiki/%E8%87%AA%E5%8A%A8%E5%AF%86%E9%92%A5%E5%AF%86%E7%A0%81)
 
@@ -130,8 +120,6 @@ key: QUEENLY
 QNXEPV YT WTWP
 ```
 
-
-
 ## [bacon24](https://zh.wikipedia.org/wiki/%E5%9F%B9%E6%A0%B9%E5%AF%86%E7%A2%BC)
 
 培根密码， 字典大小24
@@ -143,8 +131,6 @@ QNXEPV YT WTWP
 ```
 BAABAAABBBABAAABAAAB ABAAABAAAB AAAABAAAAAAAABAABBABABBAA 24
 ```
-
-
 
 ## [bacon26](https://zh.wikipedia.org/wiki/%E5%9F%B9%E6%A0%B9%E5%AF%86%E7%A2%BC)
 
@@ -158,8 +144,6 @@ BAABAAABBBABAAABAAAB ABAAABAAAB AAAABAAAAAAAABAABBABABBAA 24
 BAABBAABBBABAAABAABA ABAAABAABA AAAABAAAAAAAABAABBBAABBAB 26
 ```
 
-
-
 ## baudot
 
 博多密码
@@ -171,8 +155,6 @@ BAABBAABBBABAAABAABA ABAAABAABA AAAABAAAAAAAABAABBBAABBAB 26
 ```
 11001 00011 00111 01001 11000 10000 00100 01110 00110 10110 10100 00001 01010
 ```
-
-
 
 ## [beaufort](https://zh.m.wikipedia.org/zh-hans/%E5%8D%9A%E7%A6%8F%E7%89%B9%E5%AF%86%E7%A0%81)
 
@@ -187,8 +169,6 @@ key: FORTIFICATIONFORTIFICATIONFO
 ```
 CKMPVCPVWPIWUJOGIUAPVWRIWUUK
 ```
-
-
 
 ## [bifid](https://en.wikipedia.org/wiki/Bifid_cipher)
 
@@ -220,8 +200,6 @@ CKMPVCPVWPIWUJOGIUAPVWRIWUUK
 >.+++.------.--------.>+.>.
 ```
 
-
-
 ## bubbleBabble
 
 气泡加密
@@ -234,8 +212,6 @@ CKMPVCPVWPIWUJOGIUAPVWRIWUUK
 ximil-hymuk-derak-habak-comyk-dorok-homok-sanek-zuruf-gosyf-koxix
 ```
 
-
-
 ## [caeser](https://en.wikipedia.org/wiki/Caesar_cipher)
 
 凯撒位移密码
@@ -247,8 +223,6 @@ ximil-hymuk-derak-habak-comyk-dorok-homok-sanek-zuruf-gosyf-koxix
 ```
 QEB NRFZH YOLTK CLU GRJMP LSBO QEB IXWV ALD
 ```
-
-
 
 ## [curveCipher](https://cryptowikis.com/ClassicalCipher/TranspositionCiphers/RouteCipher/)
 
@@ -264,8 +238,6 @@ QEB NRFZH YOLTK CLU GRJMP LSBO QEB IXWV ALD
 gesfc inpho dtmwu qoury zejre hbxva lookT
 ```
 
-
-
 ## DNA
 
 **特征**: 由碱基序列AGCT组成
@@ -275,8 +247,6 @@ gesfc inpho dtmwu qoury zejre hbxva lookT
 ```
 AAT ATC AAA TTG AAG AGA ATT ACT ACA CAC
 ```
-
-
 
 ## [emojiSubstitute](https://aghorler.github.io/emoji-aes/)
 
@@ -292,13 +262,21 @@ emojiAES 替换算法
 
 提示: 解密结果搭配 PBE模块AES-256解密再次解密
 
-## [fourSquare](https://zh.m.wikipedia.org/zh-hans/%E5%9B%9B%E6%96%B9%E5%AF%86%E7%A2%BC)
+## [fourSquare](http://practicalcryptography.com/ciphers/four-square-cipher/)
 
 四方密码
 
 **特征**: 无,见提示(有两个长度为25的key)
 
 **测试数据**:
+
+key1: zgptfoihmuwdrcnykeqaxvsbl
+
+key2: mfnbdcrhsaxyogvituewlqzkp
+
+```
+TIYBFHTIZBSY
+```
 
 ## [grayCode](https://zh.m.wikipedia.org/zh/%E6%A0%BC%E9%9B%B7%E7%A0%81)
 
@@ -320,6 +298,12 @@ emojiAES 替换算法
 
 **测试数据**:
 
+key: 45329
+
+```
+HJIGWHYKGNEXWYJPQRHCLJFCBXQH
+```
+
 ## handyCode
 
 **特征**: 相同数字+分隔符组成
@@ -329,8 +313,6 @@ emojiAES 替换算法
 ```
 9 44 33 777 33 444 7777 333 555 2 4
 ```
-
-
 
 ## [hill](https://zh.m.wikipedia.org/wiki/%E5%B8%8C%E5%B0%94%E5%AF%86%E7%A0%81)
 
@@ -352,8 +334,6 @@ pfogoanpgzbn
 dloguszijluswogany
 ```
 
-
-
 ## jjencode
 
 **特征**: 特殊符号组成,大部分为$
@@ -363,8 +343,6 @@ dloguszijluswogany
 ```
 $=~[];$={___:++$,$$$$:(![]+"")[$],__$:++$,$_$_:(![]+"")[$],_$_:++$,$_$$:({}+"")[$],$$_$:($[$]+"")[$],_$$:++$,$$$_:(!""+"")[$],$__:++$,$_$:++$,$$__:({}+"")[$],$$_:++$,$$$:++$,$___:++$,$__$:++$};$.$_=($.$_=$+"")[$.$_$]+($._$=$.$_[$.__$])+($.$$=($.$+"")[$.__$])+((!$)+"")[$._$$]+($.__=$.$_[$.$$_])+($.$=(!""+"")[$.__$])+($._=(!""+"")[$._$_])+$.$_[$.$_$]+$.__+$._$+$.$;$.$$=$.$+(!""+"")[$._$$]+$.__+$._+$.$+$.$$;$.$=($.___)[$.$_][$.$_];$.$($.$($.$$+"\""+"\\"+$.__$+$.__$+$.___+$.$$$_+(![]+"")[$._$_]+(![]+"")[$._$_]+$._$+"\\"+$.__$+$._$_+"\\"+$.__$+$.__$+"\\"+$.__$+$.__$+"\\"+$.__$+$.__$+"\"")())();
 ```
-
-
 
 ## [morse](https://zh.wikipedia.org/wiki/%E6%91%A9%E5%B0%94%E6%96%AF%E7%94%B5%E7%A0%81)
 
@@ -378,8 +356,6 @@ $=~[];$={___:++$,$$$$:(![]+"")[$],__$:++$,$_$_:(![]+"")[$],_$_:++$,$_$$:({}+"")[
 -- --- .-. ... . -.-. --- -.. .
 ```
 
-
-
 ## [nihilist](https://en.wikipedia.org/wiki/Nihilist_cipher)
 
 **特征**: 数字 +分割符号
@@ -391,8 +367,6 @@ key：helloworld
 ```
 33 2335 13121441 4511234134 541451 311421 5144334132 3554 4414314515232112
 ```
-
-
 
 ## [oneTimePad](https://zh.wikipedia.org/wiki/%E4%B8%80%E6%AC%A1%E6%80%A7%E5%AF%86%E7%A2%BC%E6%9C%AC)
 
@@ -407,8 +381,6 @@ key：helloworld
 ```
 FHACTFSSPAFWYAU
 ```
-
-
 
 ## Ook
 
@@ -478,8 +450,6 @@ Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook.
 王夫 井工 夫口 由中人 井中 夫夫 由中大
 ```
 
-
-
 ## periodicTable
 
 元素周期表
@@ -491,8 +461,6 @@ Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook.
 ```
 No Hs Bk Lr Db Uup Lr Rg Rg Fm
 ```
-
-
 
 ## [playFair](https://en.wikipedia.org/wiki/Playfair_cipher)
 
@@ -506,8 +474,6 @@ No Hs Bk Lr Db Uup Lr Rg Rg Fm
 BMODZBXDNABEKUDMUIMXMOVUIFYE
 ```
 
-
-
 ## [polybius](https://en.wikipedia.org/wiki/Polybius_square)
 
 波利比乌斯, 棋盘密码
@@ -519,8 +485,6 @@ BMODZBXDNABEKUDMUIMXMOVUIFYE
 ```
 442315 4145241325 1242345233 213453 2445323543 34511542 442315 31115554 143422
 ```
-
-
 
 ## [porta](http://www.practicalcryptography.com/ciphers/classical-era/porta/)
 
@@ -536,8 +500,6 @@ key: FORTIFICATION
 synnjscvrnrlahutukucvryrlany
 ```
 
-
-
 ## qwe
 
 键盘密码, 字典为键盘顺序
@@ -550,8 +512,6 @@ synnjscvrnrlahutukucvryrlany
 ITSSGSTGF
 ```
 
-
-
 ## rabbit
 
 兔子流密码
@@ -563,8 +523,6 @@ ITSSGSTGF
 ```
 U2FsdGVkX1/OUupd4hTYG1kXn8p6QA==
 ```
-
-
 
 ## railFence
 
@@ -579,8 +537,6 @@ U2FsdGVkX1/OUupd4hTYG1kXn8p6QA==
 ```
 AKWTANTTADCA
 ```
-
-
 
 ## railFenceW
 
@@ -608,8 +564,6 @@ fklneaengh1{coc-oc}
 EBG5/13/18/47 VF GUR RNFVRFG NAQ LRG CBJRESHY PVCURE!
 ```
 
-
-
 ## rot18
 
 rot5 + rot13, 数字字母都偏移
@@ -621,8 +575,6 @@ rot5 + rot13, 数字字母都偏移
 ```
 ebg0/68/63/92 vf gur rnfvrfg naq lrg cbjreshy pvcure!
 ```
-
-
 
 ## rot47
 
@@ -636,8 +588,6 @@ ebg0/68/63/92 vf gur rnfvrfg naq lrg cbjreshy pvcure!
 #~%d^`b^`g^cf :D E96 62D:6DE 2?5 J6E A@H6C7F= 4:A96CP
 ```
 
-
-
 ## rot5
 
 位移密码, 所有数字偏移5
@@ -649,8 +599,6 @@ ebg0/68/63/92 vf gur rnfvrfg naq lrg cbjreshy pvcure!
 ```
 ROT0/68/63/92 is the easiest and yet powerful cipher!
 ```
-
-
 
 ## RSA-crack
 
@@ -674,8 +622,6 @@ RSA解密一把梭
 公正爱国公正平等公正诚信文明公正诚信文明公正诚信平等友善爱国平等诚信民主诚信文明爱国富强友善爱国平等爱国诚信平等敬业民主诚信自由平等友善平等法治诚信富强平等友善爱国平等爱国平等诚信民主法治诚信自由法治友善自由友善爱国友善平等民主
 ```
 
-
-
 ## [trifid](http://www.practicalcryptography.com/ciphers/classical-era/trifid/)
 
 三方密码
@@ -690,8 +636,6 @@ key: EPSDUCVWYM.ZLKXNBTFGORIJHAQ
 SUEFECPHSEGYYJIXIMFOFOCEJLBSP
 ```
 
-
-
 ## troll script
 
 brain fuck 变种
@@ -703,8 +647,6 @@ brain fuck 变种
 ```
 Trooloolooloolooloolooloolooloolollooooolooloolooloolooloolooooolooloolooloolooloolooloolooloooooloolooloooooloooloolooloololllllooooloololoooooololooolooloolooloolooloololoolooolooloololooooooloololooooloololooloolooloolooloolooloolooloolooloolooloololooooolooolooloololooollollollollollolllooollollollollollollollollloooooololooooolool
 ```
-
-
 
 ## [virgenene](https://zh.m.wikipedia.org/zh/%E7%BB%B4%E5%90%89%E5%B0%BC%E4%BA%9A%E5%AF%86%E7%A0%81)
 
@@ -720,8 +662,6 @@ Trooloolooloolooloolooloolooloolollooooolooloolooloolooloolooooolooloolooloolool
 LXFOPVEFRNHR
 ```
 
-
-
 ## zeroWidthChar
 
 零宽字符, [zero-width-lib ](https://github.com/yuanfux/zero-width-lib)
@@ -733,8 +673,6 @@ LXFOPVEFRNHR
 ```
 信‏‏‌‍‌﻿﻿​‌‍‎‍‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‎​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‎​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‎​‌‍‎‍‏‌​‌‍‎‍‏‎​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​‌‍‎‍‎﻿​‌‍‎‍‏‏​﻿‎﻿‌‏‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‌​‌‍‎‍‎﻿​‌‍‎‍‏‎​‌‍‎‍‎﻿​﻿‎﻿‌‏‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎‍​‌‍‎‍‏‎​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‌​‌‍‎‍‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‏‌​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‌​‌‍‎‍‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‎﻿​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‎﻿​‌‍‎‍‏‌​‏‌﻿‌‌‌‌​‏‌‎‍‌‌‌​‏‏﻿‍﻿‌‍​‌‏﻿‍‌﻿﻿​‏‏﻿‌﻿‎‌​﻿‎﻿‌‌‌‏息不在这里哦！
 ```
-
-
 
 ## [佛曰](https://www.keyfc.net/bbs/tools/tudoucode.aspx)
 
@@ -748,8 +686,6 @@ LXFOPVEFRNHR
 佛曰：麼奢道梵呼舍舍等密爍皤集怯一梵殿缽離罰喝不耶苦
 ```
 
-
-
 ## [兽音](http://hi.pcmoe.net/roar.html)
 
 **特征**:  由 ~呜嗷啊组成
@@ -759,8 +695,6 @@ LXFOPVEFRNHR
 ```
 ~呜嗷嗷嗷嗷呜啊嗷啊~呜嗷呜呜~呜啊~啊嗷啊呜嗷呜~~~嗷~呜呜呜~~嗷嗷嗷呜啊呜呜啊呜嗷呜呜啊呜嗷呜啊嗷啊呜~嗷啊啊~嗷~呜嗷嗷~啊嗷嗷嗷呜啊嗷啊啊呜嗷呜呜~嗷嗷嗷啊嗷啊呜嗷呜~~~嗷~呜呜嗷呜~嗷嗷嗷呜啊呜啊嗷呜嗷呜呜~嗷啊呜啊嗷啊呜~嗷啊呜~嗷~呜呜嗷嗷啊嗷嗷嗷呜啊嗷嗷啊呜嗷呜呜~嗷呜嗷啊嗷啊呜~嗷啊啊~嗷~呜嗷啊啊~嗷嗷嗷呜啊嗷啊嗷呜嗷呜呜~嗷呜啊啊嗷啊呜嗷嗷啊呜~嗷~呜嗷呜嗷~嗷嗷嗷呜呜呜嗷~呜嗷呜呜啊呜~呜啊嗷啊呜~嗷啊啊~嗷~呜嗷~嗷啊嗷嗷嗷呜啊呜啊嗷呜嗷呜呜~嗷啊呜啊嗷啊呜~啊~啊~嗷~呜呜呜嗷呜嗷嗷嗷呜啊嗷呜嗷呜嗷呜呜~呜~啊啊嗷啊呜嗷嗷呜~~嗷~呜呜嗷呜嗷嗷嗷嗷呜啊呜呜呜啊
 ```
-
-
 
 ## [新佛曰](http://hi.pcmoe.net/buddha.html)
 

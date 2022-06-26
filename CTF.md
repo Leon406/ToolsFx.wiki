@@ -174,15 +174,27 @@ BAABBAABBBABAAABAABA ABAAABAABA AAAABAAAAAAAABAABBBAABBAB 26
 
 
 
-## beaufort
+## [beaufort](https://zh.m.wikipedia.org/zh-hans/%E5%8D%9A%E7%A6%8F%E7%89%B9%E5%AF%86%E7%A0%81)
 
-**特征**: 
+博福特密码,是一种类似于维吉尼亚密码的替代密码,加密算法与解密算法相同
+
+**特征**: 无,见提示
 
 **测试数据**:
 
+key: FORTIFICATIONFORTIFICATIONFO
+
+```
+CKMPVCPVWPIWUJOGIUAPVWRIWUUK
+```
+
+
+
 ## [bifid](https://en.wikipedia.org/wiki/Bifid_cipher)
 
-**特征**: 
+二分密码, 双密码
+
+**特征**: 密钥矩阵,和周期
 
 **测试数据**:
 
@@ -196,37 +208,75 @@ BAABBAABBBABAAABAABA ABAAABAABA AAAABAAAAAAAABAABBBAABBAB 26
 ⡒⡂⡑⡙⡜⡜⡕⡙⡃⡖⡅⡞⡄⡟⡟=
 ```
 
-## brain fuck
+## [brain fuck](https://zh.m.wikipedia.org/zh-hans/Brainfuck)
 
-**特征**: 
+**特征**: 只有  <>.,+-[]  8个符号
 
 **测试数据**:
+
+```
+++++++++++[>+++++++>++++++++++>+++>+<<<<-]
+>++.>+.+++++++..+++.>++.<<+++++++++++++++.
+>.+++.------.--------.>+.>.
+```
+
+
 
 ## bubbleBabble
 
-**特征**: 
+气泡加密
 
-**测试数据**:
+**特征**: 5个字母 + `-`分割, 最后一个字母是`x`
 
-## caeser
+**测试数据**: 
+
+```
+ximil-hymuk-derak-habak-comyk-dorok-homok-sanek-zuruf-gosyf-koxix
+```
+
+
+
+## [caeser](https://en.wikipedia.org/wiki/Caesar_cipher)
 
 凯撒位移密码
 
-**特征**: 
+**特征**: 无,见提示
 
 **测试数据**:
 
-## curveCipher
+```
+QEB NRFZH YOLTK CLU GRJMP LSBO QEB IXWV ALD
+```
 
-**特征**: 
+
+
+## [curveCipher](https://cryptowikis.com/ClassicalCipher/TranspositionCiphers/RouteCipher/)
+
+曲路密码
+
+**特征**: 无, 见提示(需要行列数)
 
 **测试数据**:
+
+5行7列
+
+```
+gesfc inpho dtmwu qoury zejre hbxva lookT
+```
+
+
 
 ## DNA
 
-**特征**: 
+**特征**: 由碱基序列AGCT组成
 
 **测试数据**:
+
+```
+AAT ATC AAA TTG AAG AGA ATT ACT ACA CAC
+```
+
+
 
 ## [emojiSubstitute](https://aghorler.github.io/emoji-aes/)
 
@@ -242,185 +292,463 @@ emojiAES 替换算法
 
 提示: 解密结果搭配 PBE模块AES-256解密再次解密
 
-## fourSquare
+## [fourSquare](https://zh.m.wikipedia.org/zh-hans/%E5%9B%9B%E6%96%B9%E5%AF%86%E7%A2%BC)
 
-**特征**: 
+四方密码
+
+**特征**: 无,见提示(有两个长度为25的key)
+
+**测试数据**:
+
+## [grayCode](https://zh.m.wikipedia.org/zh/%E6%A0%BC%E9%9B%B7%E7%A0%81)
+
+格雷码
+
+**特征**: 由0,1组成, 见提示
 
 **测试数据**:
 
-## grayCode
-
-**特征**: 
-
-**测试数据**:
+```
+0101110001010111110110100101101001011000000101110110001011000000100101110100100001011001000101110110110001110111000101110100011101101100000101000111100111101001
+```
 
 ## gronsfeld
 
-**特征**: 
+格罗斯费尔德密码,与维吉尼亚类似
+
+**特征**: 无,见提示
 
 **测试数据**:
 
 ## handyCode
 
-**特征**: 
+**特征**: 相同数字+分隔符组成
 
 **测试数据**:
 
-## hill
+```
+9 44 33 777 33 444 7777 333 555 2 4
+```
 
-**特征**: 
+
+
+## [hill](https://zh.m.wikipedia.org/wiki/%E5%B8%8C%E5%B0%94%E5%AF%86%E7%A0%81)
+
+希尔密码
+
+**特征**: 有加密矩阵
 
 **测试数据**:
+
+密钥(偏移0) cefjcbdrh
+
+```
+pfogoanpgzbn
+```
+
+密钥(偏移1) 1 2 0 1
+
+```
+dloguszijluswogany
+```
+
+
 
 ## jjencode
 
-**特征**: 
+**特征**: 特殊符号组成,大部分为$
 
 **测试数据**:
 
-## morse
+```
+$=~[];$={___:++$,$$$$:(![]+"")[$],__$:++$,$_$_:(![]+"")[$],_$_:++$,$_$$:({}+"")[$],$$_$:($[$]+"")[$],_$$:++$,$$$_:(!""+"")[$],$__:++$,$_$:++$,$$__:({}+"")[$],$$_:++$,$$$:++$,$___:++$,$__$:++$};$.$_=($.$_=$+"")[$.$_$]+($._$=$.$_[$.__$])+($.$$=($.$+"")[$.__$])+((!$)+"")[$._$$]+($.__=$.$_[$.$$_])+($.$=(!""+"")[$.__$])+($._=(!""+"")[$._$_])+$.$_[$.$_$]+$.__+$._$+$.$;$.$$=$.$+(!""+"")[$._$$]+$.__+$._+$.$+$.$$;$.$=($.___)[$.$_][$.$_];$.$($.$($.$$+"\""+"\\"+$.__$+$.__$+$.___+$.$$$_+(![]+"")[$._$_]+(![]+"")[$._$_]+$._$+"\\"+$.__$+$._$_+"\\"+$.__$+$.__$+"\\"+$.__$+$.__$+"\\"+$.__$+$.__$+"\"")())();
+```
 
-**特征**: 
+
+
+## [morse](https://zh.wikipedia.org/wiki/%E6%91%A9%E5%B0%94%E6%96%AF%E7%94%B5%E7%A0%81)
+
+摩尔斯电码
+
+**特征**: 由 `.` `-` 分隔符组成
+
+**测试数据**: 
+
+```
+-- --- .-. ... . -.-. --- -.. .
+```
+
+
+
+## [nihilist](https://en.wikipedia.org/wiki/Nihilist_cipher)
+
+**特征**: 数字 +分割符号
 
 **测试数据**:
 
-## nihilist
+key：helloworld
 
-**特征**: 
+```
+33 2335 13121441 4511234134 541451 311421 5144334132 3554 4414314515232112
+```
+
+
+
+## [oneTimePad](https://zh.wikipedia.org/wiki/%E4%B8%80%E6%AC%A1%E6%80%A7%E5%AF%86%E7%A2%BC%E6%9C%AC)
+
+一次性密码本
+
+**特征**: 密钥跟明文长度一样
 
 **测试数据**:
 
-## oneTimePad
+密钥: MASKL NSFLD FKJPQ
 
-**特征**: 
+```
+FHACTFSSPAFWYAU
+```
 
-**测试数据**:
+
 
 ## Ook
 
-**特征**: 
+brain fuck变种
+
+**特征**:  每一段都包含Ook
 
 **测试数据**:
 
-## pawnShop
+```
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook? Ook. Ook? Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook! Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook! Ook! Ook! Ook!
+Ook! Ook! Ook? Ook. Ook? Ook! Ook. Ook? Ook! Ook! Ook! Ook! Ook! Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook? Ook. Ook? Ook! Ook. Ook? Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook! Ook! Ook! Ook! Ook! Ook! Ook? Ook.
+Ook? Ook! Ook. Ook? Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook. Ook! Ook! Ook!
+Ook! Ook! Ook! Ook! Ook! Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook!
+Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook? Ook.
+Ook? Ook! Ook. Ook? Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook!
+Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook!
+Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook? Ook. Ook? Ook! Ook. Ook? Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook? Ook. Ook? Ook! Ook. Ook? Ook. Ook. Ook! Ook.
+Ook? Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook!
+Ook! Ook! Ook! Ook! Ook! Ook? Ook. Ook? Ook! Ook. Ook? Ook! Ook! Ook! Ook!
+Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook?
+Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook?
+Ook. Ook? Ook! Ook. Ook? Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook!
+Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook! Ook. Ook. Ook. Ook! Ook. Ook. Ook. Ook! Ook. Ook. Ook. Ook! Ook.
+Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook!
+Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook? Ook. Ook? Ook! Ook. Ook? Ook. Ook.
+Ook. Ook. Ook. Ook. Ook! Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook! Ook. Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook! Ook. Ook.
+Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook! Ook? Ook! Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook.
+Ook. Ook? Ook. Ook? Ook! Ook. Ook? Ook. Ook. Ook. Ook. Ook. Ook. Ook. Ook.
+Ook. Ook. Ook. Ook. Ook! Ook. Ook? Ook.
+```
 
-**特征**: 
+
+
+## [pawnShop](https://baike.baidu.com/item/%E5%BD%93%E9%93%BA%E5%AF%86%E7%A0%81/19848621)
+
+当铺密码
+
+**特征**: 中文
 
 **测试数据**:
+
+```
+王夫 井工 夫口 由中人 井中 夫夫 由中大
+```
+
+
 
 ## periodicTable
 
-**特征**: 
+元素周期表
+
+**特征**: 元素符号 + 分隔符
 
 **测试数据**:
 
-## playFair
+```
+No Hs Bk Lr Db Uup Lr Rg Rg Fm
+```
 
-**特征**: 
+
+
+## [playFair](https://en.wikipedia.org/wiki/Playfair_cipher)
+
+**特征**: 无,见提示
+
+**测试数据**:
+
+密码: playfairexample
+
+```
+BMODZBXDNABEKUDMUIMXMOVUIFYE
+```
+
+
+
+## [polybius](https://en.wikipedia.org/wiki/Polybius_square)
+
+波利比乌斯, 棋盘密码
+
+**特征**: 数字1-5组成
 
 **测试数据**:
 
-## polybius
+```
+442315 4145241325 1242345233 213453 2445323543 34511542 442315 31115554 143422
+```
 
-**特征**: 
+
+
+## [porta](http://www.practicalcryptography.com/ciphers/classical-era/porta/)
+
+一种多表替换密码
+
+**特征**: 无,见提示
 
 **测试数据**:
 
-## porta
+key: FORTIFICATION
 
-**特征**: 
+```
+synnjscvrnrlahutukucvryrlany
+```
 
-**测试数据**:
+
 
 ## qwe
 
-**特征**: 
+键盘密码, 字典为键盘顺序
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+```
+ITSSGSTGF
+```
+
+
 
 ## rabbit
 
-**特征**: 
+兔子流密码
+
+**特征**: U2FsdGVkX1开头
 
 **测试数据**:
+
+```
+U2FsdGVkX1/OUupd4hTYG1kXn8p6QA==
+```
+
+
 
 ## railFence
 
-**特征**: 
+围栏密码,普通
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+栏数: 5
+
+```
+AKWTANTTADCA
+```
+
+
 
 ## railFenceW
 
-**特征**: 
+围栏密码 W型
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+栏数: 7
+
+```
+fklneaengh1{coc-oc}
+```
 
 ## rot13
 
-**特征**: 
+位移密码,加密和解密相同, caeser密码, 字母偏移13
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+```
+EBG5/13/18/47 VF GUR RNFVRFG NAQ LRG CBJRESHY PVCURE!
+```
+
+
 
 ## rot18
 
-**特征**: 
+rot5 + rot13, 数字字母都偏移
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+```
+ebg0/68/63/92 vf gur rnfvrfg naq lrg cbjreshy pvcure!
+```
+
+
 
 ## rot47
 
-**特征**: 
+对数字、字母、常用符号进行编码,偏移47
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+```
+#~%d^`b^`g^cf :D E96 62D:6DE 2?5 J6E A@H6C7F= 4:A96CP
+```
+
+
 
 ## rot5
 
-**特征**: 
+位移密码, 所有数字偏移5
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+```
+ROT0/68/63/92 is the easiest and yet powerful cipher!
+```
+
+
 
 ## RSA-crack
 
-**特征**: 
+RSA解密一把梭
+
+**特征**: RSA题型, 大整数
 
 **测试数据**:
+
+见 [rsa](https://github.com/Leon406/ToolsFx/tree/dev/testdata/ctf/rsa)
 
 ## socialCoreValue
 
-**特征**: 
+社会主义核心价值观
+
+**特征**: 由富强、民主、文明、和谐，自由、平等、公正、法治，爱国、敬业、诚信、友善组成
 
 **测试数据**:
 
-## trifid
+```
+公正爱国公正平等公正诚信文明公正诚信文明公正诚信平等友善爱国平等诚信民主诚信文明爱国富强友善爱国平等爱国诚信平等敬业民主诚信自由平等友善平等法治诚信富强平等友善爱国平等爱国平等诚信民主法治诚信自由法治友善自由友善爱国友善平等民主
+```
 
-**特征**: 
+
+
+## [trifid](http://www.practicalcryptography.com/ciphers/classical-era/trifid/)
+
+三方密码
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+key: EPSDUCVWYM.ZLKXNBTFGORIJHAQ
+
+```
+SUEFECPHSEGYYJIXIMFOFOCEJLBSP
+```
+
+
 
 ## troll script
 
-**特征**: 
+brain fuck 变种
+
+**特征**: 由trol组成
 
 **测试数据**:
 
-## virgenene
+```
+Trooloolooloolooloolooloolooloolollooooolooloolooloolooloolooooolooloolooloolooloolooloolooloooooloolooloooooloooloolooloololllllooooloololoooooololooolooloolooloolooloololoolooolooloololooooooloololooooloololooloolooloolooloolooloolooloolooloolooloololooooolooolooloololooollollollollollolllooollollollollollollollollloooooololooooolool
+```
 
-**特征**: 
+
+
+## [virgenene](https://zh.m.wikipedia.org/zh/%E7%BB%B4%E5%90%89%E5%B0%BC%E4%BA%9A%E5%AF%86%E7%A0%81)
+
+维吉尼亚密码
+
+**特征**: 无,见提示
 
 **测试数据**:
+
+密钥: LEMONLEMONLE
+
+```
+LXFOPVEFRNHR
+```
+
+
 
 ## zeroWidthChar
 
-**特征**: 
+零宽字符, [zero-width-lib ](https://github.com/yuanfux/zero-width-lib)
+
+**特征**: 无,见提示
 
 **测试数据**:
 
-## 佛曰
+```
+信‏‏‌‍‌﻿﻿​‌‍‎‍‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‎​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‎​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‎​‌‍‎‍‏‌​‌‍‎‍‏‎​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​‌‍‎‍‎﻿​‌‍‎‍‏‏​﻿‎﻿‌‏‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‌​‌‍‎‍‎﻿​‌‍‎‍‏‎​‌‍‎‍‎﻿​﻿‎﻿‌‏‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎﻿​‌‍‎‍‎‍​‌‍‎‍‏‎​‌‍‎‍‏‌​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‎﻿​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‎​‌‍‎‍‏‏​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‌​‌‍‎‍‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​﻿‎﻿‌‏‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‏‌​‌‍‎‍‎‍​‌‍‎‍‏‌​‌‍‎‍‏‌​‌‍‎‍‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‌​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‎﻿​‌‍‎‍‏‏​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‏‏​‌‍‎‍‎﻿​‌‍‎‍‎‍​﻿‎﻿‌‏‎﻿​‌‍‎‍‎﻿​‌‍‎‍‏‌​‏‌﻿‌‌‌‌​‏‌‎‍‌‌‌​‏‏﻿‍﻿‌‍​‌‏﻿‍‌﻿﻿​‏‏﻿‌﻿‎‌​﻿‎﻿‌‌‌‏息不在这里哦！
+```
 
-**特征**: 
+
+
+## [佛曰](https://www.keyfc.net/bbs/tools/tudoucode.aspx)
+
+与佛论禅
+
+**特征**: `佛曰：`开头
 
 **测试数据**:
+
+```
+佛曰：麼奢道梵呼舍舍等密爍皤集怯一梵殿缽離罰喝不耶苦
+```
+
+
 
 ## [兽音](http://hi.pcmoe.net/roar.html)
 

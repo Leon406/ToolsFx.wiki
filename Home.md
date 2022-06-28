@@ -1,6 +1,6 @@
 功能介绍
 
-* CTF
+* [CTF](https://github.com/Leon406/ToolsFx/wiki/CTF)
 * 编解码
 * 编码转换
 * BigInt

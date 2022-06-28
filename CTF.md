@@ -178,6 +178,16 @@ CKMPVCPVWPIWUJOGIUAPVWRIWUUK
 
 **测试数据**:
 
+key: ABCDEFGHIKLMNOPQRSTUVWXYZ
+
+周期: 4
+
+```
+hbabiqsuto
+```
+
+
+
 ## braille(盲文)
 
 **特征**: 盲文符号

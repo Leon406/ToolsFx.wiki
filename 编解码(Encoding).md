@@ -28,7 +28,7 @@ E5BC80E58F91E5B7A5E585B7E99B86E59088206279206C656F6E343036403532706F6A69652E636E
 
 使用了ASCII编码中可打印的32个字符(大写字母A~Z和数字2~7)对任意字节数据进行编码.
 
-**特征**: A~Z 2~7  =
+**特征**: A-Z  2-7  =
 
 **测试数据**:
 
@@ -68,7 +68,7 @@ MAHJV1X5YMIHRRDJ0HQLTZ0WNFLYDP0W01ME2E8MTAT3QNDXRXGNH7HJYAYY5Q
 CR58UvatBfMNr917q5LwvMbAtrpuA5s3iCQe5eDivFqEz8LN1Ytu6aH
 ```
 
-## base58Check
+## [base58Check](https://en.bitcoin.it/wiki/Base58Check_encoding)
 
 相比Base64，Base58不使用数字"0"，字母大写"O"，字母大写"I"，和字母小写"l"，以及"+"和"/"符号
 
@@ -130,7 +130,7 @@ jh--*O-/P5V<*E?l'mFhOGG#gGp$p7Df.Bc2F',TE,TK*AM.J1
 
 ## base85 IPv6
 
-
+base85变种, 编码IPv6 地址(RFC 1924)
 
 **特征**: 
 
@@ -153,6 +153,8 @@ a[:hQLeff={07_Q]1SQUCG}LfVG!U^;m1t*EplJB2TX6},?iTB
 ```
 
 ## base92
+
+用92个可见字符表示
 
 **特征**: 
 
@@ -234,7 +236,7 @@ hex高低位交换
 5e cb 08 5e f8 19 5e 7b 5a 5e 58 7b 9e b9 68 5e 09 88 02 26 97 02 c6 56 f6 e6 43 03 63 04 53 23 07 f6 a6 96 56 e2 36 e6
 ```
 
-## htmlEntity
+## [htmlEntity](https://wikipedia.org/wiki/List_of_XML_and_HTML_character_entity_references)
 
 **特征**: &#数字;
 
@@ -246,7 +248,9 @@ hex高低位交换
 
 ## jsHex
 
-**特征**: 
+javascript 16进制表示, shell code
+
+**特征**: \x 两位16进制
 
 **测试数据**:
 
@@ -256,7 +260,9 @@ hex高低位交换
 
 ## jsOctal
 
-**特征**: 
+javascript 8进制表示
+
+**特征**:  \数字
 
 **测试数据**:
 
@@ -266,7 +272,9 @@ hex高低位交换
 
 ## octal
 
-**特征**: 
+字符8进制表示
+
+**特征**: 数字 + 分隔符 只有0-7
 
 **测试数据**:
 
@@ -274,9 +282,11 @@ hex高低位交换
 57400 51721 56745 50567 113306 52010 40 142 171 40 154 145 157 156 64 60 66 100 65 62 160 157 152 151 145 56 143 156
 ```
 
-## punnyCode
+## [punnyCode](https://en.wikipedia.org/wiki/Punycode)
 
-**特征**: 
+国际化域名编码
+
+**特征**: xn--
 
 **测试数据**:
 
@@ -284,7 +294,7 @@ hex高低位交换
 xn-- by leon406@52pojie-9n25ag54av8ai52m9sfx650b.cn
 ```
 
-## quotedPrintable
+## [quotedPrintable](https://wikipedia.org/wiki/Quoted-printable)
 
 
 
@@ -345,7 +355,7 @@ smu81pcfi7irf9f5gmruj6s6sm88g832f4g6opbfdoq30di06kp70rrad5iisore
 34557100345437107455572274541333751467033454410404030474440330625573343206015440065144701573246454513461556
 ```
 
-## unicode
+## [unicode](http://cryptowikis.com/EncodeDecode/Unicode/)
 
 统一编码
 
@@ -359,7 +369,9 @@ smu81pcfi7irf9f5gmruj6s6sm88g832f4g6opbfdoq30di06kp70rrad5iisore
 
 
 
-## urlEncode
+## [urlEncode](http://cryptowikis.com/EncodeDecode/URL/)
+
+又叫百分号编码，是统一资源定位(URL)编码方式
 
 **特征**:  % + 2位16进制
 
@@ -369,9 +381,13 @@ smu81pcfi7irf9f5gmruj6s6sm88g832f4g6opbfdoq30di06kp70rrad5iisore
 %E5%BC%80%E5%8F%91%E5%B7%A5%E5%85%B7%E9%9B%86%E5%90%88%20by%20leon406%4052pojie.cn
 ```
 
-## uuEncode
+## [uuEncode](http://cryptowikis.com/EncodeDecode/UUencode/)
 
-**特征**: 
+最早在unix 邮件系统中使用，全称：Unix-to-Unix encoding
+
+与base64及其相似，但是UUencode不用写映射表，是通过加32转换到可打印字符范围中。比起base64来，更为简单！
+
+**特征**:  
 
 **测试数据**:
 
@@ -379,7 +395,7 @@ smu81pcfi7irf9f5gmruj6s6sm88g832f4g6opbfdoq30di06kp70rrad5iisore
 HY;R`Y8^1Y;>EY86WZ9N&Y9"((&)Y(&QE;VXT,#9`-3)P;VII92YC;@``
 ```
 
-## xxEncode
+## [xxEncode](http://cryptowikis.com/EncodeDecode/XXencode/)
 
 **特征**: 
 
@@ -391,6 +407,8 @@ ctPm+tMyFtPSZtMKruNi4tN06647t64lZPqsoA1N+BH7kPqddNGtXPU++
 
 ## Z85
 
+base85变种, 没有 `" ` `\`
+
 **特征**: 
 
 **测试数据**:
@@ -398,9 +416,3 @@ ctPm+tMyFtPSZtMKruNi4tN06647t64lZPqsoA1N+BH7kPqddNGtXPU++
 ```
 <?cc9KceLkRr9Au(6)B?KCC2*C{3{mz/dx=hB6bPAbPG9wIdFg
 ```
-
-## 参考
-
-
-
-[ctf-wiki.org](https://ctf-wiki.org/crypto/introduction/)

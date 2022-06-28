@@ -1,7 +1,7 @@
 功能介绍
 
 * [CTF](https://github.com/Leon406/ToolsFx/wiki/CTF)
-* 编解码
+* [编解码](https://github.com/Leon406/ToolsFx/wiki/%E7%BC%96%E8%A7%A3%E7%A0%81(Encoding))
 * 编码转换
 * BigInt
 * 字符处理

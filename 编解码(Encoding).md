@@ -118,9 +118,9 @@ JJLamodrHXspZr5qUcfZYO3u0Gdw3fhzQqxO834pCgRbqcvOn3Vkju
 
 ## [base85](https://en.wikipedia.org/wiki/Ascii85)
 
-又称**Ascii85**
+又称**Ascii85**, 字典为ASCII码序列
 
-**特征**: 
+**特征**: 数字+ 大小写字母 +符号(`.-:+=^!/*?&<>()[]{}@%$#`) 
 
 **测试数据**:
 
@@ -132,7 +132,7 @@ jh--*O-/P5V<*E?l'mFhOGG#gGp$p7Df.Bc2F',TE,TK*AM.J1
 
 base85变种, 编码IPv6 地址(RFC 1924)
 
-**特征**: 
+**特征**:  数字+ 大小写字母 +符号(`!#$%&()*+-;<=>?@^_  {|}~) 
 
 **测试数据**:
 
@@ -156,7 +156,7 @@ a[:hQLeff={07_Q]1SQUCG}LfVG!U^;m1t*EplJB2TX6},?iTB
 
 用92个可见字符表示
 
-**特征**: 
+**特征**: 数字+ 大小写字母 +符号
 
 **测试数据**:
 
@@ -296,7 +296,7 @@ xn-- by leon406@52pojie-9n25ag54av8ai52m9sfx650b.cn
 
 ## [quotedPrintable](https://wikipedia.org/wiki/Quoted-printable)
 
-
+可打印字符引用编码,电子邮件原始信息编码
 
 **特征**: = 2位16进制
 
@@ -367,8 +367,6 @@ smu81pcfi7irf9f5gmruj6s6sm88g832f4g6opbfdoq30di06kp70rrad5iisore
 \u5f00\u53d1\u5de5\u5177\u96c6\u5408\u20\u62\u79\u20\u6c\u65\u6f\u6e\u34\u30\u36\u40\u35\u32\u70\u6f\u6a\u69\u65\u2e\u63\u6e
 ```
 
-
-
 ## [urlEncode](http://cryptowikis.com/EncodeDecode/URL/)
 
 又叫百分号编码，是统一资源定位(URL)编码方式
@@ -387,7 +385,9 @@ smu81pcfi7irf9f5gmruj6s6sm88g832f4g6opbfdoq30di06kp70rrad5iisore
 
 与base64及其相似，但是UUencode不用写映射表，是通过加32转换到可打印字符范围中。比起base64来，更为简单！
 
-**特征**:  
+字典为64位
+
+**特征**:  数字+大写字母 + 符号
 
 **测试数据**:
 
@@ -397,7 +397,9 @@ HY;R`Y8^1Y;>EY86WZ9N&Y9"((&)Y(&QE;VXT,#9`-3)P;VII92YC;@``
 
 ## [xxEncode](http://cryptowikis.com/EncodeDecode/XXencode/)
 
-**特征**: 
+字典为64位
+
+**特征**: 数字+大小写字母 + 符号(+-)
 
 **测试数据**:
 
@@ -409,7 +411,7 @@ ctPm+tMyFtPSZtMKruNi4tN06647t64lZPqsoA1N+BH7kPqddNGtXPU++
 
 base85变种, 没有 `" ` `\`
 
-**特征**: 
+**特征**:  数字+ 大小写字母 +符号(`.-:+=^!/*?&<>()[]{}@%$#`) 
 
 **测试数据**:
 

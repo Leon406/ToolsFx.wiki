@@ -10,7 +10,7 @@
 * 对称加密(stream)
 * 非对称加密
 * Qrcode
-* PBE
+* [PBE](https://github.com/Leon406/ToolsFx/wiki/PBE)
 * Browser
 * ApiPost(插件)
 * 压缩(插件)

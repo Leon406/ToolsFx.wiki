@@ -16,4 +16,4 @@
 * 压缩(插件)
 * 经纬度相关(插件)
 * 关于
-* FAQ
+* [FAQ](https://github.com/Leon406/ToolsFx/wiki/FAQ)
